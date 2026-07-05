@@ -1,0 +1,35 @@
+Copy and Paste This Prompt:
+Act as an expert front-end developer. Build a complete, professional, and modern single-file HTML website for a hospital. The entire layout, structure, and styling must be contained within a single index.html file (using internal CSS within a <style> tag). 
+
+The website must strictly include the following sections and features:
+
+1. Navigation Bar:
+   - A clean, sticky navigation bar at the top with a placeholder for a hospital logo/name on the left.
+   - Clickable navigation links on the right for: Home, About, Rooms, and Contact.
+   - Implement smooth scrolling so that clicking these links smoothly glides the user to the respective section on the same page (e.g., href="#about").
+
+2. Hero Section (Home):
+   - A welcoming headline (e.g., "Compassionate Care, Advanced Medicine").
+   - A brief, impact-driven introductory sentence about the hospital's mission.
+   - A high-quality placeholder image representing the hospital (use a clean Unsplash placeholder URL like [link removed] for the hospital photo).
+   - A prominent "Book an Appointment" Call-to-Action (CTA) button.
+
+3. About Us Section:
+   - A section detailing the hospital's history, core values, and commitment to patient care.
+   - Include a grid displaying key statistics (e.g., "50+ Specialties", "200+ Expert Doctors", "24/7 Emergency Care").
+
+4. Rooms & Accommodations Section:
+   - A visually appealing grid layout showcasing different room tiers available for patients (e.g., General Ward, Semi-Private Room, Deluxe Suite).
+   - Each room card should include a placeholder image, room type title, a brief description of amenities (e.g., Wi-Fi, AC, continuous monitoring), and a clean layout.
+
+5. Contact Us Section:
+   - A multi-column footer or section containing:
+     - Essential hospital information: Physical address, central phone number, and emergency contact email.
+     - A clean, non-functional contact form with fields for Patient Name, Email, Phone, and Message, concluding with a "Send Message" button.
+
+Design & Technical Requirements:
+- Use a trustworthy and professional color palette (e.g., deep medical blues, clean whites, and soft teal or green accents).
+- Ensure modern typography using a clean sans-serif font family (like 'Segoe UI' or 'Arial').
+- Include CSS hover effects on the navigation links, CTA buttons, and room cards to maximize engagement.
+- Ensure the layout is fully responsive and looks flawless on desktop, tablet, and mobile displays.
+- Provide clean, well-commented HTML5 and CSS3 code only. Do not include external markdown, explanations, or separate
